@@ -1,5 +1,5 @@
 {% set name = "cuda-sanitizer-api" %}
-{% set version = "13.5.25" %}
+{% set version = "13.5.76" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -10,10 +10,10 @@
 {% set extension = "zip" %}  # [win]
 {% set exists = "which" %}  # [not win]
 {% set exists = "where" %}  # [win]
-{% set sha256 = "483451f82bc238002cd569f8595305d3fc023cd9d36398d033a40edb96b5bcbf" %}  # [linux64]
-{% set sha256 = "bfa752a2033f2abccccacced35055a12852a4b6da18d8b100789f09fbec312c5" %}  # [aarch64]
-{% set sha256 = "c21d333e8beb31c74eb8f6369602fad9662d26ef092e937fe84ffe1a94436b8e" %}  # [win64]
-{% set sha256 = "b413b33d10f6aa306f3a9b1b8b1ba6bbcce9bb5564e1e6626eea138833d365e8" %}  # [win and arm64]
+{% set sha256 = "4309177d99a9a925e7b759a2f17b965e701c44c249f2a48b3bdebac416f143b1" %}  # [linux64]
+{% set sha256 = "ec739f33663bad96bb8d5cdf2c2473b32ffb2ab314b7b440fcdc09d33f9609c8" %}  # [aarch64]
+{% set sha256 = "6736a055d22dbfd5df6f922443e8f037fa01fe9929730ecff103ab3b6f6c3f4f" %}  # [win64]
+{% set sha256 = "ba62c65e4a95d2b0f1f4d9f79e18ba365c3a8fe4dbbfbd9e65d1bcd042e9b94b" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}
@@ -24,7 +24,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 1
+  number: 0
   binary_relocation: false
   skip: true  # [osx or ppc64le]
   missing_dso_whitelist:
